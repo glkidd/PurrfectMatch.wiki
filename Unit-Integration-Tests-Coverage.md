@@ -1,4 +1,4 @@
-
+`
  PASS  test/App.test.tsx (9.034s)
 ------------------------|----------|----------|----------|----------|-------------------|
 File                    |  % Stmts | % Branch |  % Funcs |  % Lines | Uncovered Line #s |
@@ -36,4 +36,4 @@ Test Suites: 13 passed, 13 total
 Tests:       7 todo, 30 passed, 37 total
 Snapshots:   22 passed, 22 total
 Time:        10.658s
-Ran all test suites.
+Ran all test suites.`
